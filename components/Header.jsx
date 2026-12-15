@@ -3,7 +3,6 @@ import Link from 'next/link';
 import { useRouter } from 'next/router';
 import { useEffect, useState } from 'react';
 import { Slant as Hamburger } from 'hamburger-react';
-import { BsFileEarmarkText } from 'react-icons/bs';
 
 export default function Header() {
   const [showMenu, setShowMenu] = useState(false);
@@ -75,12 +74,6 @@ export default function Header() {
               <li
                 className={`py-2 px-[22px] rounded cursor-pointer text-base font-semibold hover:bg-hover-nav hover:text-white mobile:py-2 mobile:px-3 mobile:bg-nav-mobile-bg mobile:text-nav-mobile-text mobile:text-lg mobile:hover:bg-nav-mobile-bg mobile:hover:text-nav-mobile-text ${isActive('/about') ? 'bg-hover-nav text-white mobile:!bg-white mobile:!text-black' : 'text-[#a0a0a0]'}`}>
                 About
-              </li>
-            </Link>
-            <Link href="/resume" scroll={false}>
-              <li
-                className={`py-2 px-[22px] rounded cursor-pointer text-base font-semibold hover:bg-hover-nav hover:text-white flex items-center justify-center gap-2 mobile:py-2 mobile:px-3 mobile:bg-nav-mobile-bg mobile:text-nav-mobile-text mobile:text-lg mobile:hover:bg-nav-mobile-bg mobile:hover:text-nav-mobile-text ${isActive('/resume') ? 'bg-hover-nav text-white mobile:!bg-white mobile:!text-black' : 'text-[#a0a0a0]'}`}>
-                Resume <BsFileEarmarkText />
               </li>
             </Link>
           </ul>
