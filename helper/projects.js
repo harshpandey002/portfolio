@@ -1,6 +1,6 @@
 export const projects = [
   {
-    image: "juice-cover.svg",
+    image: "juice-cover.png",
     title: "JuiceXP Platform",
     skills: [
       "Nextjs",
@@ -47,7 +47,7 @@ export const projects = [
     ],
   },
   {
-    image: "pouch-cover.svg",
+    image: "pouch-cover.png",
     title: "Pouch",
     skills: [
       "Expo",
