@@ -122,7 +122,7 @@ export default function About() {
             <li className="text-text-body text-base">
               Developed by me using{' '}
               <a className="text-white underline underline-offset-[6px] hover:text-link-hover" href="https://nextjs.org/" rel="noreferrer" target="_blank">
-                Nextjs
+                Next.js
               </a>
               .
             </li>
