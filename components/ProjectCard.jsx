@@ -7,7 +7,7 @@ export default function ProjectCard({ data }) {
   const content = (
     <>
       <span className="w-16 h-16 min-w-[64px] min-h-[64px] rounded-img flex overflow-hidden bg-[#111] p-1">
-        <img className="w-full h-full object-contain" src={image} alt={title} />
+        <img className="w-full h-full object-contain" src={image} alt="" />
       </span>
       <span>
         <h5 className="text-lg font-normal leading-[var(--line-height)] text-text-heading">
