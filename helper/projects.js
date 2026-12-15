@@ -47,7 +47,7 @@ export const projects = [
     ],
   },
   {
-    image: "pouch-cover.svg",
+    image: "pouch-cover.png",
     title: "Pouch",
     skills: [
       "Expo",
