@@ -68,7 +68,7 @@ export const projects = [
     ],
   },
   {
-    image: "algo-cover.svg",
+    image: "algo-cover.png",
     title: "Algo Trading",
     skills: [
       "Next.js",
