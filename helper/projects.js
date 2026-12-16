@@ -70,6 +70,7 @@ export const projects = [
   {
     image: "algo-cover.png",
     title: "Algo Trading",
+    status: "Actively maintained",
     skills: [
       "Next.js",
       "React",
@@ -86,25 +87,6 @@ export const projects = [
     description: [
       "A single-tenant options execution desk for Zerodha Kite Connect. The product focuses on one-trade-at-a-time execution: live tick streams, authoritative candle sync, option-chain selection, risk-based sizing previews, armed limit entries, protective stop-loss placement, trail-to-breakeven, and ours-only square-off flows.",
       "The most important engineering work lives server-side: frozen anchor candles, synthetic stop-limit triggers, durable active-trade state on disk, order-update reconciliation, Kite WebSocket fan-out over SSE, structured logging, Sentry instrumentation, and deployment safeguards that prevent shipping while a trade is active.",
-    ],
-  },
-  {
-    title: "LockWars",
-    skills: [
-      "Expo",
-      "React Native",
-      "TypeScript",
-      "Firebase",
-      "Socket.io",
-      "Zustand",
-      "Jotai",
-    ],
-    url: {
-      label: "Private project",
-    },
-    description: [
-      "A fantasy sports mobile application spanning auth, multi-step signup, lobbies, lineups, player cards, matchup rooms, promotions, token-shop screens, wallet deposit/withdraw flows, and realtime chat.",
-      "The app combines Expo Router, NativeWind, Firebase services, socket-driven lobby and lineup contexts, typed API clients, shared server/client event types, Zustand slices, Jotai atoms, and separate server-side Prisma code for backend state.",
     ],
   },
   {
@@ -205,7 +187,26 @@ export const projects = [
     },
     description: [
       "A bug bounty platform, where security researchers can report security vulnerabilities in organization's web or mobile applications and get rewarded in case of valid submission.",
-      "My role in the project was to design and develop front-end of the application. HexaBug uses Auth0 to authenticate users and has sophisticated features like Jira/Slack integration, custom markdown syntax, secure embeddable forms, and more. Currently portal is not open for all to use.",
+      "My role in the project was to design and develop front-end of the application. HexaBug uses Auth0 to authenticate users and has sophisticated features like Jira/Slack integration, custom markdown syntax, secure embeddable forms, and more.",
+    ],
+  },
+  {
+    title: "LockWars",
+    skills: [
+      "Expo",
+      "React Native",
+      "TypeScript",
+      "Firebase",
+      "Socket.io",
+      "Zustand",
+      "Jotai",
+    ],
+    url: {
+      label: "Private project",
+    },
+    description: [
+      "A fantasy sports mobile application spanning auth, multi-step signup, lobbies, lineups, player cards, matchup rooms, promotions, token-shop screens, wallet deposit/withdraw flows, and realtime chat.",
+      "The app combines Expo Router, NativeWind, Firebase services, socket-driven lobby and lineup contexts, typed API clients, shared server/client event types, Zustand slices, Jotai atoms, and separate server-side Prisma code for backend state.",
     ],
   },
   {

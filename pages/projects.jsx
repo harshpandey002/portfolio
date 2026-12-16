@@ -8,6 +8,9 @@ import { projects } from "helper/projects";
 import { BiLinkExternal } from "react-icons/bi";
 
 export default function Projects() {
+  const activeProjects = projects.filter((project) => project.url?.link || project.status);
+  const archivedProjects = projects.filter((project) => !project.url?.link && !project.status);
+
   return (
     <Layout title="Projects – Harsh Pandey">
       <div>
@@ -47,8 +50,8 @@ export default function Projects() {
           exit="exit"
           className="flex flex-col gap-24"
         >
-          {projects.map((data, i) => (
-            <Project key={i + 1} data={data} />
+          {activeProjects.map((data) => (
+            <Project key={data.title} data={data} />
           ))}
         </motion.div>
 
@@ -65,15 +68,21 @@ export default function Projects() {
           animate="visible"
           exit="exit"
           variants={fadeIn}
-          className="flex w-[var(--width)] mx-auto flex-col"
+          className="flex flex-col"
         >
+          <div className="w-[var(--width)] mx-auto">
           <h3 className="text-[32px] text-text-heading font-semibold mb-8 mobile:font-bold">Graveyard</h3>
           <p className="-mt-4 text-text-body text-base leading-[var(--line-height)]">
             Significant projects I worked on that are now retired.
           </p>
 
-          <div className="flex flex-col gap-5 mt-10">
-            <div>
+          </div>
+
+          <div className="flex flex-col gap-10 mt-10">
+            {archivedProjects.map((data) => (
+              <Project key={data.title} data={data} archived />
+            ))}
+            <div className="w-[var(--width)] mx-auto">
               <h4 className="text-[17px] font-semibold text-text-heading">EduCompanion</h4>
               <p className="mt-2 text-base text-text-body leading-[var(--line-height)]">
                 Another Education Platform but with affiliate links, users can
@@ -81,7 +90,7 @@ export default function Projects() {
                 particular domain.
               </p>
             </div>
-            <div>
+            <div className="w-[var(--width)] mx-auto">
               <h4 className="text-[17px] font-semibold text-text-heading">Beyond Pinks</h4>
               <p className="mt-2 text-base text-text-body leading-[var(--line-height)]">
                 A Mentoring Platform focused on women and LGBT of corporates
@@ -96,8 +105,8 @@ export default function Projects() {
   );
 }
 
-function Project({ data }) {
-  const { image, title, description, skills, url } = data;
+function Project({ data, archived = false }) {
+  const { image, title, description, skills, url, status } = data;
 
   return (
     <div>
@@ -105,15 +114,17 @@ function Project({ data }) {
         <img className="rounded-card w-full mb-10 mobile:mb-7" src={image} alt={title} />
       )}
       <div className="w-[var(--width)] mx-auto">
-        <h4 className="text-[30px] mb-4 font-semibold text-text-heading mobile:text-[22px] mobile:font-extrabold">{title}</h4>
+        <h4 className={archived
+          ? "text-[17px] font-semibold text-text-heading mb-2"
+          : "text-[30px] mb-4 font-semibold text-text-heading mobile:text-[22px] mobile:font-extrabold"}>{title}</h4>
 
-        <div className="flex flex-col gap-3 mb-4">
+        <div className={`flex flex-col gap-3 ${archived ? "" : "mb-4"}`}>
           {description.map((desc, i) => (
             <p className="text-text-body text-base leading-[var(--line-height)]" key={i + 1}>{desc}</p>
           ))}
         </div>
 
-        <div className="mb-6 flex flex-wrap items-center gap-5 mobile:gap-4">
+        <div className={`flex flex-wrap items-center gap-5 mobile:gap-4 ${archived ? "mt-4" : "mb-6"}`}>
           {skills?.map((skill, i) => (
             <span className="text-base font-extrabold text-text-body mobile:text-sm" key={i + 1}>{skill}</span>
           ))}
@@ -126,11 +137,11 @@ function Project({ data }) {
           >
             {url.label} <BiLinkExternal />
           </button>
-        ) : (
+        ) : !archived ? (
           <span className="border border-border-btn-alt bg-btn-bg inline-flex items-center justify-center gap-2 text-base py-2 px-4 rounded-pill text-text-muted">
-            {url.label}
+            {url.label}{status && ` · ${status}`}
           </span>
-        )}
+        ) : null}
       </div>
     </div>
   );
