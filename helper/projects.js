@@ -1,7 +1,7 @@
 export const projects = [
   {
     image: "juice-cover.png",
-    title: "JuiceXP Platform",
+    title: "JuiceXP",
     skills: [
       "Next.js",
       "React",
@@ -23,7 +23,7 @@ export const projects = [
     ],
   },
   {
-    image: "roost-cover.svg",
+    image: "roost-cover.png",
     title: "Roost",
     skills: [
       "Expo",
@@ -68,7 +68,7 @@ export const projects = [
     ],
   },
   {
-    image: "algo-cover.svg",
+    image: "algo-cover.png",
     title: "Algo Trading",
     skills: [
       "Next.js",
@@ -89,7 +89,6 @@ export const projects = [
     ],
   },
   {
-    image: "lockwars-cover.svg",
     title: "LockWars",
     skills: [
       "Expo",
@@ -109,7 +108,7 @@ export const projects = [
     ],
   },
   {
-    image: "forecast-cover.svg",
+    image: "forecast-cover.png",
     title: "Forecast Dashboard",
     skills: [
       "Next.js",
@@ -129,7 +128,7 @@ export const projects = [
     ],
   },
   {
-    image: "shadcn-theme-cover.svg",
+    image: "shadcn-theme-cover.png",
     title: "shadcn Theme Generator",
     skills: [
       "Next.js",
@@ -149,7 +148,7 @@ export const projects = [
     ],
   },
   {
-    image: "numa-cover.svg",
+    image: "numa-cover.png",
     title: "Numa Swap Interface",
     skills: ["Next.js", "TypeScript", "wagmi", "viem", "Jotai", "Tailwind CSS"],
     url: {

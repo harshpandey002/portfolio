@@ -1,7 +1,7 @@
 export const featured = [
   {
     image: "juiceIcon.png",
-    title: "JuiceXP Platform",
+    title: "JuiceXP",
     description:
       "A private org monorepo for a production fan-engagement platform: quests, prizes, workspaces, dashboards, mobile surfaces, shared packages, and backend systems.",
     link: "https://juicelabs.io",
