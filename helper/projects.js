@@ -1,7 +1,7 @@
 export const projects = [
   {
     image: "juice-cover.png",
-    title: "JuiceXP Platform",
+    title: "JuiceXP",
     skills: [
       "Next.js",
       "React",
@@ -129,7 +129,7 @@ export const projects = [
     ],
   },
   {
-    image: "shadcn-theme-cover.svg",
+    image: "shadcn-theme-cover.png",
     title: "shadcn Theme Generator",
     skills: [
       "Next.js",
@@ -149,7 +149,7 @@ export const projects = [
     ],
   },
   {
-    image: "numa-cover.svg",
+    image: "numa-cover.png",
     title: "Numa Swap Interface",
     skills: ["Next.js", "TypeScript", "wagmi", "viem", "Jotai", "Tailwind CSS"],
     url: {
