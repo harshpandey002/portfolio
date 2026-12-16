@@ -23,7 +23,7 @@ export const projects = [
     ],
   },
   {
-    image: "roost-cover.svg",
+    image: "roost-cover.png",
     title: "Roost",
     skills: [
       "Expo",
