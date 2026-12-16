@@ -1,9 +1,9 @@
 export const projects = [
   {
-    image: "juice-cover.svg",
-    title: "JuiceXP Platform",
+    image: "juice-cover.png",
+    title: "JuiceXP",
     skills: [
-      "Nextjs",
+      "Next.js",
       "React",
       "TypeScript",
       "Prisma",
@@ -23,7 +23,7 @@ export const projects = [
     ],
   },
   {
-    image: "roost-cover.svg",
+    image: "roost-cover.png",
     title: "Roost",
     skills: [
       "Expo",
@@ -47,7 +47,7 @@ export const projects = [
     ],
   },
   {
-    image: "pouch-cover.svg",
+    image: "pouch-cover.png",
     title: "Pouch",
     skills: [
       "Expo",
@@ -59,8 +59,8 @@ export const projects = [
       "Zustand",
     ],
     url: {
-      label: "App Store",
-      link: "https://apps.apple.com/us/app/pouch-expense-tracker/id6779575380",
+      label: "pouch.harshpandey.com",
+      link: "https://pouch.harshpandey.com",
     },
     description: [
       "A minimalist, mobile-first expense tracker designed around fast entry, local-first persistence, and a warm consumer-product feel. The app supports categories, tags, spending groups, budgets, calendar views, card-based insights, CSV export, onboarding, and a 60-day trial flow.",
@@ -68,10 +68,10 @@ export const projects = [
     ],
   },
   {
-    image: "algo-cover.svg",
+    image: "algo-cover.png",
     title: "Algo Trading",
     skills: [
-      "Nextjs",
+      "Next.js",
       "React",
       "TypeScript",
       "Kite Connect",
@@ -89,7 +89,6 @@ export const projects = [
     ],
   },
   {
-    image: "lockwars-cover.svg",
     title: "LockWars",
     skills: [
       "Expo",
@@ -101,7 +100,7 @@ export const projects = [
       "Jotai",
     ],
     url: {
-      label: "Private repository",
+      label: "Private project",
     },
     description: [
       "A fantasy sports mobile application spanning auth, multi-step signup, lobbies, lineups, player cards, matchup rooms, promotions, token-shop screens, wallet deposit/withdraw flows, and realtime chat.",
@@ -109,19 +108,19 @@ export const projects = [
     ],
   },
   {
-    image: "forecast-cover.svg",
+    image: "forecast-cover.png",
     title: "Forecast Dashboard",
     skills: [
-      "Nextjs",
+      "Next.js",
       "TypeScript",
       "Discord API",
       "Prisma",
       "Jotai",
       "TanStack Table",
-      "Tailwindcss",
+      "Tailwind CSS",
     ],
     url: {
-      label: "Private repository",
+      label: "Private project",
     },
     description: [
       "A Discord server dashboard for running AI-generation campaigns, managing guild onboarding, choosing admin channels, checking bot permissions, tracking generation credits, and exporting campaign analytics.",
@@ -129,12 +128,12 @@ export const projects = [
     ],
   },
   {
-    image: "shadcn-theme-cover.svg",
+    image: "shadcn-theme-cover.png",
     title: "shadcn Theme Generator",
     skills: [
-      "Nextjs",
+      "Next.js",
       "TypeScript",
-      "Tailwindcss",
+      "Tailwind CSS",
       "shadcn/ui",
       "Radix UI",
       "Jotai",
@@ -149,9 +148,9 @@ export const projects = [
     ],
   },
   {
-    image: "numa-cover.svg",
+    image: "numa-cover.png",
     title: "Numa Swap Interface",
-    skills: ["Nextjs", "TypeScript", "wagmi", "viem", "Jotai", "Tailwindcss"],
+    skills: ["Next.js", "TypeScript", "wagmi", "viem", "Jotai", "Tailwind CSS"],
     url: {
       label: "numa-beta.vercel.app",
       link: "https://numa-beta.vercel.app",
@@ -164,19 +163,19 @@ export const projects = [
   {
     image: "dopp.png",
     title: "Crowdfunding Dapp",
-    skills: ["Solidity", "Thirdweb", "TypeScript", "Tailwindcss", "Nextjs"],
+    skills: ["Solidity", "Thirdweb", "TypeScript", "Tailwind CSS", "Next.js"],
     url: {
       label: "dopp.vercel.app",
       link: "https://dopp.vercel.app/",
     },
     description: [
-      "Designed and Developed this Dapp where user can raise or donate funds to different campaigns of their choice. Payments are done in Goerli Ether.",
+      "Designed and Developed this Dapp where users can raise or donate funds to different campaigns of their choice. Payments are done in Goerli Ether.",
     ],
   },
   {
     image: "openriver.png",
     title: "OpenRiver",
-    skills: ["Nextjs", "Thirdweb", "Moralis"],
+    skills: ["Next.js", "Thirdweb", "Moralis"],
     url: {
       label: "openriver-thirdweb.vercel.app",
       link: "https://openriver-thirdweb.vercel.app/",
@@ -188,43 +187,43 @@ export const projects = [
   {
     image: "blocktrain.png",
     title: "BlockTrain",
-    skills: ["Nextjs", "Firebase"],
+    skills: ["Next.js", "Firebase"],
     url: {
       label: "blocktrain.info",
       link: "https://blocktrain.info",
     },
     description: [
-      "An educational platform where user can learn everything user need to know about Web3 and Blockchain with a series of articles, in-depth tutorials, structured courses and complete project guides.",
+      "An educational platform where users can learn everything they need to know about Web3 and Blockchain with a series of articles, in-depth tutorials, structured courses and complete project guides.",
     ],
   },
   {
     image: "hexabug.png",
     title: "HexaBug",
-    skills: ["Reactjs", "Auth0"],
+    skills: ["React", "Auth0"],
     url: {
-      label: "Confidential",
+      label: "Private project",
     },
     description: [
-      "A bug bounty platform, where security researchers can report security vulnerablities in organization's web or mobile applications and get rewarded in case of valid submission.",
+      "A bug bounty platform, where security researchers can report security vulnerabilities in organization's web or mobile applications and get rewarded in case of valid submission.",
       "My role in the project was to design and develop front-end of the application. HexaBug uses Auth0 to authenticate users and has sophisticated features like Jira/Slack integration, custom markdown syntax, secure embeddable forms, and more. Currently portal is not open for all to use.",
     ],
   },
   {
     image: "tradebook.png",
     title: "TradeBook",
-    skills: ["Nextjs", "MongoDb"],
+    skills: ["Next.js", "MongoDB"],
     url: {
       label: "tradebook.vercel.app",
       link: "https://tradebook.vercel.app/",
     },
     description: [
-      "A full-stack Trade Journaling Application for intraday traders to review their trades from different trading platform which will help them control their risk per trade and keep track of their progress.",
+      "A full-stack Trade Journaling Application for intraday traders to review their trades from different trading platforms, which will help them control their risk per trade and keep track of their progress.",
     ],
   },
   {
     image: "story.png",
     title: "Story",
-    skills: ["Reactjs", "Redux"],
+    skills: ["React", "Redux", "React Quill", "Framer Motion"],
     url: {
       label: "react-medium.netlify.app",
       link: "https://react-medium.netlify.app/",

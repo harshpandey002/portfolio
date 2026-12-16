@@ -78,14 +78,14 @@ export default function Projects() {
               <p className="mt-2 text-base text-text-body leading-[var(--line-height)]">
                 Another Education Platform but with affiliate links, users can
                 explore learning paths and courses required to excel in a
-                perticular domain.
+                particular domain.
               </p>
             </div>
             <div>
               <h4 className="text-[17px] font-semibold text-text-heading">Beyond Pinks</h4>
               <p className="mt-2 text-base text-text-body leading-[var(--line-height)]">
-                A Mentoring Platform focused on women and LGBT of coorporates
-                where an employees can book a slot with leaders of big companies
+                A Mentoring Platform focused on women and LGBT of corporates
+                where employees can book a slot with leaders of big companies
                 and get mentored on different aspects of life.
               </p>
             </div>
@@ -101,7 +101,9 @@ function Project({ data }) {
 
   return (
     <div>
-      <img className="rounded-card w-full mb-10 mobile:mb-7" src={image} alt={title} />
+      {image && (
+        <img className="rounded-card w-full mb-10 mobile:mb-7" src={image} alt={title} />
+      )}
       <div className="w-[var(--width)] mx-auto">
         <h4 className="text-[30px] mb-4 font-semibold text-text-heading mobile:text-[22px] mobile:font-extrabold">{title}</h4>
 
