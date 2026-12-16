@@ -89,7 +89,6 @@ export const projects = [
     ],
   },
   {
-    image: "lockwars-cover.svg",
     title: "LockWars",
     skills: [
       "Expo",

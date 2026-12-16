@@ -101,7 +101,9 @@ function Project({ data }) {
 
   return (
     <div>
-      <img className="rounded-card w-full mb-10 mobile:mb-7" src={image} alt={title} />
+      {image && (
+        <img className="rounded-card w-full mb-10 mobile:mb-7" src={image} alt={title} />
+      )}
       <div className="w-[var(--width)] mx-auto">
         <h4 className="text-[30px] mb-4 font-semibold text-text-heading mobile:text-[22px] mobile:font-extrabold">{title}</h4>
 
