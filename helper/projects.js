@@ -109,7 +109,7 @@ export const projects = [
     ],
   },
   {
-    image: "forecast-cover.svg",
+    image: "forecast-cover.png",
     title: "Forecast Dashboard",
     skills: [
       "Next.js",
