@@ -2,6 +2,9 @@ export const projects = [
   {
     image: "juice-cover.png",
     title: "JuiceXP",
+    builtWith: "hand",
+    summary:
+      "A fan-engagement and rewards platform for live events: quests, prizes, workspaces and operator dashboards in one TypeScript monorepo.",
     skills: [
       "Next.js",
       "React",
@@ -25,6 +28,9 @@ export const projects = [
   {
     image: "roost-cover.png",
     title: "Roost",
+    builtWith: "hand",
+    summary:
+      "A shipped iOS social food app for finding restaurants, saving wishlists, posting reviews and following other foodies.",
     skills: [
       "Expo",
       "React Native",
@@ -49,6 +55,9 @@ export const projects = [
   {
     image: "pouch-cover.png",
     title: "Pouch",
+    builtWith: "ai",
+    summary:
+      "A minimalist iPhone expense tracker with local-first storage, groups, budgets and insights.",
     skills: [
       "Expo",
       "React Native",
@@ -68,8 +77,44 @@ export const projects = [
     ],
   },
   {
+    image: "bluffclub-cover.png",
+    title: "Bluff Club",
+    builtWith: "ai",
+    summary:
+      "A bluffing party game played in phone browsers: write a fake answer, fool your friends and spot the real one.",
+    skills: ["React", "TypeScript", "Fastify", "Socket.IO", "Vite", "Docker"],
+    url: {
+      label: "bluffclub.harshpandey.com",
+      link: "https://bluffclub.harshpandey.com",
+    },
+    description: [
+      "A party game for 2 to 12 players where everyone answers the same question in secret, then votes on which answer is real. It runs online with 4-letter room codes or offline on one Wi-Fi network, with trivia decks, \"about you\" decks, decks for two, custom decks, a secret mode and a big-screen view for a TV.",
+      "The server is authoritative: one Node process runs Fastify and Socket.IO, keeps every room in memory, and sends each player a snapshot that hides who wrote which answer until the results. There are no accounts; a seat is a random id in the browser, so a reload or a dropped connection puts you straight back in the game.",
+    ],
+  },
+  {
+    image: "unscroll-cover.png",
+    title: "Unscroll",
+    builtWith: "ai",
+    status: "Coming soon",
+    summary:
+      "An iPhone screen time limit that locks the apps you choose when the day's minutes run out, and lets you earn more by finishing your habits.",
+    skills: ["Swift", "SwiftUI", "FamilyControls", "DeviceActivity", "ManagedSettings"],
+    url: {
+      label: "unscroll.harshpandey.com",
+      link: "https://unscroll.harshpandey.com",
+    },
+    description: [
+      "A screen time limiter with no snooze button. You pick the apps and a number of minutes a day; when the minutes are gone the apps lock until midnight, unless you tick off the habits you set for yourself and earn more time.",
+      "A native SwiftUI app built on Apple's Screen Time frameworks, with separate extensions for monitoring usage, drawing the lock screen and handling its buttons. Limits can be lowered at any time but only raised from the next day, and a strict mode stops the app from being deleted.",
+    ],
+  },
+  {
     image: "algo-cover.png",
     title: "Algo Trading",
+    builtWith: "ai",
+    summary:
+      "A single-user options execution desk for Zerodha Kite with live charts, risk-based sizing and a server-side order engine.",
     status: "Actively maintained",
     skills: [
       "Next.js",
@@ -92,6 +137,8 @@ export const projects = [
   {
     image: "forecast-cover.png",
     title: "Forecast Dashboard",
+    summary:
+      "A Discord server dashboard for running AI-generation campaigns, tracking credits and exporting analytics.",
     skills: [
       "Next.js",
       "TypeScript",
@@ -112,6 +159,9 @@ export const projects = [
   {
     image: "shadcn-theme-cover.png",
     title: "shadcn Theme Generator",
+    builtWith: "hand",
+    summary:
+      "Generates light and dark shadcn/ui theme variables from one base color, with a live component preview.",
     skills: [
       "Next.js",
       "TypeScript",
@@ -132,6 +182,9 @@ export const projects = [
   {
     image: "numa-cover.png",
     title: "Numa Swap Interface",
+    builtWith: "hand",
+    summary:
+      "A Web3 swap interface for minting NUMA with rETH and redeeming it back on Arbitrum.",
     skills: ["Next.js", "TypeScript", "wagmi", "viem", "Jotai", "Tailwind CSS"],
     url: {
       label: "numa-beta.vercel.app",
@@ -145,6 +198,9 @@ export const projects = [
   {
     image: "dopp.png",
     title: "Crowdfunding Dapp",
+    builtWith: "hand",
+    summary:
+      "A dapp for raising and donating funds to campaigns, paid in Goerli Ether.",
     skills: ["Solidity", "Thirdweb", "TypeScript", "Tailwind CSS", "Next.js"],
     url: {
       label: "dopp.vercel.app",
@@ -157,6 +213,9 @@ export const projects = [
   {
     image: "openriver.png",
     title: "OpenRiver",
+    builtWith: "hand",
+    summary:
+      "An NFT marketplace built on thirdweb contracts and the Moralis API, with no backend.",
     skills: ["Next.js", "Thirdweb", "Moralis"],
     url: {
       label: "openriver-thirdweb.vercel.app",
@@ -169,6 +228,9 @@ export const projects = [
   {
     image: "blocktrain.png",
     title: "BlockTrain",
+    builtWith: "hand",
+    summary:
+      "An education platform for learning Web3 and blockchain through articles, tutorials and courses.",
     skills: ["Next.js", "Firebase"],
     url: {
       label: "blocktrain.info",
@@ -181,6 +243,8 @@ export const projects = [
   {
     image: "hexabug.png",
     title: "HexaBug",
+    summary:
+      "A bug bounty platform where security researchers report vulnerabilities and get rewarded for valid ones.",
     skills: ["React", "Auth0"],
     url: {
       label: "Private project",
@@ -192,6 +256,8 @@ export const projects = [
   },
   {
     title: "LockWars",
+    summary:
+      "A fantasy sports mobile app with lobbies, lineups, wallet flows and realtime chat.",
     skills: [
       "Expo",
       "React Native",
@@ -212,6 +278,9 @@ export const projects = [
   {
     image: "tradebook.png",
     title: "TradeBook",
+    builtWith: "hand",
+    summary:
+      "A trade journal for intraday traders to review their trades and control risk per trade.",
     skills: ["Next.js", "MongoDB"],
     url: {
       label: "tradebook.vercel.app",
@@ -224,6 +293,9 @@ export const projects = [
   {
     image: "story.png",
     title: "Story",
+    builtWith: "hand",
+    summary:
+      "A minimal note-taking app with a rich text editor and smooth transitions.",
     skills: ["React", "Redux", "React Quill", "Framer Motion"],
     url: {
       label: "react-medium.netlify.app",

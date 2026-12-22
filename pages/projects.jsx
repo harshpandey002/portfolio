@@ -3,13 +3,30 @@ import AnimatedText from "@/components/AnimatedText";
 import Layout from "@/components/Layout";
 import { motion } from "framer-motion";
 import { cards, fadeIn, hr, noStagger, stagger } from "helper/animate";
-import { open } from "@/helper/util";
 import { projects } from "helper/projects";
+import Link from "next/link";
+import { useState } from "react";
 import { BiLinkExternal } from "react-icons/bi";
 
+const isActive = (project) => project.url?.link || project.status;
+
+const retired = [
+  ...projects.filter((project) => !isActive(project)),
+  {
+    title: "EduCompanion",
+    summary:
+      "An education platform with affiliate links, where users explore the learning paths and courses needed to excel in a domain.",
+  },
+  {
+    title: "Beyond Pinks",
+    summary:
+      "A mentoring platform for women and LGBT employees, who can book a slot with leaders of big companies.",
+  },
+];
+
 export default function Projects() {
-  const activeProjects = projects.filter((project) => project.url?.link || project.status);
-  const archivedProjects = projects.filter((project) => !project.url?.link && !project.status);
+  const aiProjects = projects.filter((p) => isActive(p) && p.builtWith === "ai");
+  const handProjects = projects.filter((p) => isActive(p) && p.builtWith !== "ai");
 
   return (
     <Layout title="Projects – Harsh Pandey">
@@ -27,10 +44,9 @@ export default function Projects() {
 
           <motion.p className="text-lg leading-[var(--line-height)] text-text-muted" variants={noStagger}>
             <AnimatedText>
-              I've built products of various types and sizes, from private
-              product platforms and mobile apps to trading tools, dashboards,
-              Web3 interfaces, and developer utilities. Here is a collection of
-              some of my projects and experiences.
+              Products of various types and sizes: platforms, mobile apps,
+              trading tools, Web3 interfaces and developer utilities. They are
+              split by how they were made, with AI or by hand.
             </AnimatedText>
           </motion.p>
         </motion.div>
@@ -43,17 +59,28 @@ export default function Projects() {
           id="hr"
         />
 
-        <motion.div
+        <motion.section
           variants={cards}
           initial="hidden"
           animate="visible"
           exit="exit"
-          className="flex flex-col gap-24"
         >
-          {activeProjects.map((data) => (
-            <Project key={data.title} data={data} />
-          ))}
-        </motion.div>
+          <SectionHeading title="Built with AI">
+            Recent products, made since AI coding tools became part of how I
+            work. The product, design and architecture decisions are mine; AI
+            wrote much of the code with me. Three of them are out for anyone to
+            use, and you can find those on the{" "}
+            <Link href="/apps" scroll={false}>
+              <a className="text-text-heading underline underline-offset-4 hover:text-white">Apps page</a>
+            </Link>
+            .
+          </SectionHeading>
+          <Grid>
+            {aiProjects.map((data) => (
+              <Project key={data.title} data={data} />
+            ))}
+          </Grid>
+        </motion.section>
 
         <motion.hr
           variants={hr}
@@ -63,86 +90,120 @@ export default function Projects() {
           id="hr"
         />
 
-        <motion.div
+        <motion.section
+          variants={fadeIn}
           initial="hidden"
           animate="visible"
           exit="exit"
-          variants={fadeIn}
-          className="flex flex-col"
         >
-          <div className="w-[var(--width)] mx-auto">
-          <h3 className="text-[32px] text-text-heading font-semibold mb-8 mobile:font-bold">Graveyard</h3>
-          <p className="-mt-4 text-text-body text-base leading-[var(--line-height)]">
-            Significant projects I worked on that are now retired.
-          </p>
-
-          </div>
-
-          <div className="flex flex-col gap-10 mt-10">
-            {archivedProjects.map((data) => (
-              <Project key={data.title} data={data} archived />
+          <SectionHeading title="Built by hand">
+            From the years before AI could write code. Everything here was
+            designed, typed and debugged the long way.
+          </SectionHeading>
+          <Grid>
+            {handProjects.map((data) => (
+              <Project key={data.title} data={data} />
             ))}
-            <div className="w-[var(--width)] mx-auto">
-              <h4 className="text-[17px] font-semibold text-text-heading">EduCompanion</h4>
-              <p className="mt-2 text-base text-text-body leading-[var(--line-height)]">
-                Another Education Platform but with affiliate links, users can
-                explore learning paths and courses required to excel in a
-                particular domain.
-              </p>
-            </div>
-            <div className="w-[var(--width)] mx-auto">
-              <h4 className="text-[17px] font-semibold text-text-heading">Beyond Pinks</h4>
-              <p className="mt-2 text-base text-text-body leading-[var(--line-height)]">
-                A Mentoring Platform focused on women and LGBT of corporates
-                where employees can book a slot with leaders of big companies
-                and get mentored on different aspects of life.
-              </p>
-            </div>
+          </Grid>
+        </motion.section>
+
+        <motion.hr
+          variants={hr}
+          initial="hidden"
+          animate="visible"
+          exit="exit"
+          id="hr"
+        />
+
+        <motion.section
+          variants={fadeIn}
+          initial="hidden"
+          animate="visible"
+          exit="exit"
+        >
+          <SectionHeading title="Graveyard">
+            Significant projects I worked on that are now retired.
+          </SectionHeading>
+          <div className="grid grid-cols-2 gap-x-8 gap-y-8 mobile:grid-cols-1">
+            {retired.map(({ title, summary, skills }) => (
+              <div key={title}>
+                <h3 className="text-[17px] font-semibold text-text-heading">{title}</h3>
+                <p className="mt-2 text-base text-text-body leading-[var(--line-height)]">{summary}</p>
+                {skills && (
+                  <p className="mt-2 text-sm text-text-meta">{skills.join(" · ")}</p>
+                )}
+              </div>
+            ))}
           </div>
-        </motion.div>
+        </motion.section>
       </div>
     </Layout>
   );
 }
 
-function Project({ data, archived = false }) {
-  const { image, title, description, skills, url, status } = data;
+function SectionHeading({ title, children }) {
+  return (
+    <div className="mb-10">
+      <h2 className="text-[32px] text-text-heading font-semibold mobile:text-2xl mobile:font-bold">{title}</h2>
+      <p className="mt-3 text-text-body text-base leading-[var(--line-height)]">{children}</p>
+    </div>
+  );
+}
+
+function Grid({ children }) {
+  return (
+    <div className="grid grid-cols-2 items-start gap-x-6 gap-y-10 mobile:grid-cols-1">
+      {children}
+    </div>
+  );
+}
+
+function Project({ data }) {
+  const { image, title, summary, description, skills, url, status } = data;
+  const [showDetails, setShowDetails] = useState(false);
+  const note = [url.link ? null : url.label, status].filter(Boolean).join(" · ");
 
   return (
-    <div>
+    <article>
       {image && (
-        <img className="rounded-card w-full mb-10 mobile:mb-7" src={image} alt={title} />
+        <img
+          className="rounded-card w-full aspect-[1350/751] object-cover border border-card-border mb-5"
+          src={`/${image}`}
+          alt={title}
+        />
       )}
-      <div className="w-[var(--width)] mx-auto">
-        <h4 className={archived
-          ? "text-[17px] font-semibold text-text-heading mb-2"
-          : "text-[30px] mb-4 font-semibold text-text-heading mobile:text-[22px] mobile:font-extrabold"}>{title}</h4>
+      <h3 className="text-xl font-semibold text-text-heading">{title}</h3>
+      <p className="mt-2 text-text-body text-base leading-[var(--line-height)]">{summary}</p>
+      <p className="mt-3 text-sm text-text-meta leading-relaxed">{skills.join(" · ")}</p>
 
-        <div className={`flex flex-col gap-3 ${archived ? "" : "mb-4"}`}>
+      {showDetails && (
+        <div className="mt-4 flex flex-col gap-3">
           {description.map((desc, i) => (
-            <p className="text-text-body text-base leading-[var(--line-height)]" key={i + 1}>{desc}</p>
+            <p className="text-text-body text-[15px] leading-[var(--line-height)]" key={i + 1}>{desc}</p>
           ))}
         </div>
+      )}
 
-        <div className={`flex flex-wrap items-center gap-5 mobile:gap-4 ${archived ? "mt-4" : "mb-6"}`}>
-          {skills?.map((skill, i) => (
-            <span className="text-base font-extrabold text-text-body mobile:text-sm" key={i + 1}>{skill}</span>
-          ))}
-        </div>
-
-        {url.link ? (
-          <button
-            onClick={() => open(url.link)}
-            className="border border-border-btn-alt bg-btn-bg flex items-center justify-center gap-2 text-base py-2 px-4 rounded-pill text-white hover:bg-hover-btn-alt"
+      <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+        {url.link && (
+          <a
+            href={url.link}
+            target="_blank"
+            rel="noreferrer"
+            className="flex items-center gap-2 text-text-heading hover:text-white"
           >
             {url.label} <BiLinkExternal />
-          </button>
-        ) : !archived ? (
-          <span className="border border-border-btn-alt bg-btn-bg inline-flex items-center justify-center gap-2 text-base py-2 px-4 rounded-pill text-text-muted">
-            {url.label}{status && ` · ${status}`}
-          </span>
-        ) : null}
+          </a>
+        )}
+        {note && <span className="text-text-muted">{note}</span>}
+        <button
+          onClick={() => setShowDetails((prev) => !prev)}
+          aria-expanded={showDetails}
+          className="text-text-muted underline underline-offset-4 hover:text-white"
+        >
+          {showDetails ? "Less" : "More"}
+        </button>
       </div>
-    </div>
+    </article>
   );
 }
