@@ -17,7 +17,7 @@ Read the app's file before touching that app. Then read that repo's own `CLAUDE.
 ## Working across repos
 
 - On Harsh's Mac every repo is a sibling folder under `~/Code/`. Work in the app's own folder and commit there.
-- In a cloud session only this repo is checked out. Clone the app's repo first (most are private). The Unscroll app has no remote yet, so it can only be worked on from the Mac.
+- In a cloud session only this repo is checked out. Clone the app's repo first (most are private). The iOS apps (Pouch, Unscroll) can be edited anywhere but only built and released from the Mac.
 - When a page on the portfolio depends on another site (for example a landing page linking to `/apps`), ship the portfolio side first so links never 404.
 
 ## Keep this context current (required)

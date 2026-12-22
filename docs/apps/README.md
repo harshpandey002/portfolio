@@ -6,7 +6,7 @@ Last reviewed: 2026-12-23.
 | --- | --- | --- | --- | --- | --- |
 | Portfolio | Personal site, projects and apps pages | Live | `portfolio` (this repo, public) | harshpandey.com | [portfolio.md](portfolio.md) |
 | Pouch | iPhone expense tracker | Live on the App Store | `Pouch` (private) + `pouch-site` (public) | pouch.harshpandey.com | [pouch.md](pouch.md) |
-| Unscroll | iPhone app blocker | Coming soon (not yet released) | local only, no remote + `unscroll-site` (private) | unscroll.harshpandey.com | [unscroll.md](unscroll.md) |
+| Unscroll | iPhone app blocker | Coming soon (not yet released) | `unscroll` (private) + `unscroll-site` (private) | unscroll.harshpandey.com | [unscroll.md](unscroll.md) |
 | Bluff Club | Multiplayer bluffing party game in the browser | Live | `bluff-club` (private) | bluffclub.harshpandey.com | [bluff-club.md](bluff-club.md) |
 | Algo Trading | Private options trading desk | Live, single user | `algo-trading` (private) | trading.harshpandey.com | [algo-trading.md](algo-trading.md) |
 | Analytics dashboard | Private numbers for all of the above | Live, behind a password | `analytics-dashboard` (private) | analytics.harshpandey.com | [analytics-dashboard.md](analytics-dashboard.md) |

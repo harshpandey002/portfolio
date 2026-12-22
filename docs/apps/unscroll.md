@@ -4,9 +4,10 @@ An iPhone app blocker.
 
 - **Status:** coming soon. The app is registered in App Store Connect (bundle ID `com.harshpandey.unscroll`, version 1.0) but not yet released.
 
-## App (local only)
+## App (`unscroll` repo, private)
 
-- **Where:** `~/Code/unscroll` on the Mac. **This folder is not a git repo and has no remote**, so the app code is not backed up and cannot be worked on from the cloud. Putting it in a private GitHub repo is an open task.
+- **Where:** `~/Code/unscroll` on the Mac. In git since 2026-12-23; before that the code existed only on the Mac. Build output (`build/`) and the landing page folder (`site/`, its own repo) are ignored.
+- Building and releasing need Xcode on a Mac, so cloud sessions can read and edit the code but cannot build it.
 - **Stack:** native SwiftUI using Apple's Screen Time frameworks (FamilyControls, DeviceActivity, ManagedSettings). Targets: `Unscroll` (app), `Monitor`, `Shield`, `ShieldAction` (extensions), `Shared`. The Xcode project is generated from `project.yml`.
 - **Scripts (`scripts/`):** `release.sh` (build and upload), `screenshots.sh` (store screenshots), `asc.py` (signed App Store Connect API calls), `review_contact.py`. Store assets are in `store/`.
 - **Analytics:** none in the app by choice; usage numbers come from App Store Connect only.
