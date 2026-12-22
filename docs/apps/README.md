@@ -15,7 +15,7 @@ All repos are under the GitHub account `harshpandey002`. On the Mac they are sib
 
 Public-facing apps (the ones on the portfolio's `/apps` page): Pouch, Bluff Club, Unscroll. Algo Trading is listed on `/projects` only.
 
-Shared setup is in [infrastructure.md](infrastructure.md). Adding an app: [new-app-checklist.md](new-app-checklist.md).
+How things ship: [deployment.md](deployment.md). How analytics is wired: [analytics.md](analytics.md). Domains, DNS and accounts: [infrastructure.md](infrastructure.md). Adding an app: [new-app-checklist.md](new-app-checklist.md).
 
 ## Cross-app conventions
 

@@ -9,7 +9,9 @@ This repo is two things:
 
 - [`docs/apps/README.md`](docs/apps/README.md): the list of apps, where each one's code lives and where it is hosted.
 - One file per app in `docs/apps/` with status, stack, commands, deploy steps, rules and open work.
-- [`docs/apps/infrastructure.md`](docs/apps/infrastructure.md): domains, DNS, hosting, analytics and accounts.
+- [`docs/apps/deployment.md`](docs/apps/deployment.md): how each site and app gets from a commit to live.
+- [`docs/apps/analytics.md`](docs/apps/analytics.md): how every site and app reports, which events exist, and how the dashboard reads them.
+- [`docs/apps/infrastructure.md`](docs/apps/infrastructure.md): domains, DNS, hosting and accounts.
 - [`docs/apps/new-app-checklist.md`](docs/apps/new-app-checklist.md): what to do when a new app is added.
 
 Read the app's file before touching that app. Then read that repo's own `CLAUDE.md`, which is the authority for rules inside it; the files here are the cross-app summary.
@@ -19,6 +21,15 @@ Read the app's file before touching that app. Then read that repo's own `CLAUDE.
 - On Harsh's Mac every repo is a sibling folder under `~/Code/`. Work in the app's own folder and commit there.
 - In a cloud session only this repo is checked out. Clone the app's repo first (most are private). The iOS apps (Pouch, Unscroll) can be edited anywhere but only built and released from the Mac.
 - When a page on the portfolio depends on another site (for example a landing page linking to `/apps`), ship the portfolio side first so links never 404.
+
+## Working from the cloud
+
+Cloud sessions get this repo and nothing from Harsh's Mac. That means:
+
+- **Can do:** change any website or the dashboard (clone the repo, edit, push to `main`), change app source code, manage PostHog endpoints, DNS, Vercel and Render through connectors if they are connected to the session.
+- **Cannot do:** build or release the iOS apps, publish a Pouch over-the-air update, run anything needing the App Store Connect key, or read `.env.local` files. Leave those as clearly described steps for Harsh to run on the Mac.
+- **Identifiers are not written here.** Look them up when needed: PostHog project ids through the PostHog connector's project list, Vercel project and team ids through the Vercel connector, Render service ids through the Render connector.
+- If a private repo cannot be cloned, say so and stop; do not work around it.
 
 ## Keep this context current (required)
 

@@ -32,7 +32,7 @@ Identifiers, addresses and secrets are left out on purpose (this repo is public)
 - **PostHog (US cloud)**, two organisations with one project each:
   - "Apps & Sites": the portfolio, the Pouch app, the Pouch site and the Unscroll site. Web events are told apart by `$host`; Pouch app events by `$lib = posthog-react-native`.
   - "Bluff Club": the game.
-- The websites use cookieless mode, so there is no consent banner and visitor IDs change daily.
+- The portfolio and Pouch site use cookieless mode, so there is no consent banner and visitor IDs change daily. Full wiring: [analytics.md](analytics.md).
 - **App Store Connect** supplies store numbers for Pouch and Unscroll.
 - Everything is shown together at analytics.harshpandey.com.
 

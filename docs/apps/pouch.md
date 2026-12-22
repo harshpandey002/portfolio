@@ -2,7 +2,7 @@
 
 A minimalist expense tracker for iPhone. Free, with every feature included.
 
-- **Status:** live on the App Store since 2026-08 (version 1.7.0 as of 2026-12). An Android release is planned.
+- **Status:** live on the App Store since 2026-08 (`app.json` says version 1.7.1, build 12 as of 2026-12-23). An Android release is planned.
 - **App Store:** https://apps.apple.com/app/id6779575380 . Bundle ID `com.harshpandey.pouch`.
 
 ## App (`Pouch` repo, private)

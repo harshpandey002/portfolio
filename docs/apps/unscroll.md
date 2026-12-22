@@ -17,7 +17,7 @@ An iPhone app blocker.
 - **Where:** `~/Code/unscroll/site` (its own git repo inside the app folder). **Live:** unscroll.harshpandey.com on Vercel, auto-deploys `main`. Plain HTML; `vercel.json` only turns on clean URLs.
 - **Pages:** `index.html`, `privacy.html`.
 - Ends with a launch section whose receipt design Pouch's pricing section copies.
-- Analytics events: `story_locked`, `habits_completed`, `receipt_seen`, plus page views.
+- Analytics events: `story_locked`, `habits_completed`, `receipt_seen`, plus page views. The script is inline at the end of `index.html` and keeps nothing in the browser.
 - One push (2026-12-22) did not trigger a Vercel build and had to be deployed by hand; nothing was misconfigured and later pushes deployed normally. If it happens again, deploy with `vercel deploy --prod` from the folder.
 
 ## At launch
